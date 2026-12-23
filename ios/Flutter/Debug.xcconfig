@@ -1,0 +1,5 @@
+#include? "Pods/Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"
+#include "Generated.xcconfig"
+
+// Build the simulator slice for the Mac running Xcode.
+ARCHS[sdk=iphonesimulator*] = $(NATIVE_ARCH_ACTUAL)
