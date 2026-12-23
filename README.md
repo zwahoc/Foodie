@@ -1,7 +1,13 @@
 <div align="center">
   <h1>Foodie</h1>
   <p><strong>Find somewhere new to eat, see what friends ordered and save places for later.</strong></p>
-  <p><code>Flutter</code> <code>Dart</code> <code>Supabase</code> <code>iOS</code> <code>Android</code></p>
+  <p>
+    <img src="https://img.shields.io/badge/Flutter-3.41.8-027DFD" alt="Flutter 3.41.8">
+    <img src="https://img.shields.io/badge/Dart-3.11.5-01579B" alt="Dart 3.11.5">
+    <img src="https://img.shields.io/badge/backend-Supabase-21875E" alt="Backend: Supabase">
+    <img src="https://img.shields.io/badge/platform-iOS%20%7C%20Android-E64A35" alt="Platforms: iOS and Android">
+    <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-2EA44F" alt="MIT licence"></a>
+  </p>
   <img src="docs/images/social-preview.png" width="760" alt="Foodie's Discover feed beside a Blind Box card for a ramen restaurant">
   <p><small>iPhone simulator screens with fictional accounts, sample photos and a fixed location.</small></p>
 </div>
